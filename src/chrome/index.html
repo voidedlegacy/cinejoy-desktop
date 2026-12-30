@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'" />
+    <title>Cinejoy</title>
+    <link rel="stylesheet" href="chrome.css" />
+  </head>
+  <body>
+    <header class="bar" id="bar">
+      <nav class="nav">
+        <button id="back" data-action="back" title="Back" aria-label="Back" disabled>
+          <svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" /></svg>
+        </button>
+        <button id="forward" data-action="forward" title="Forward" aria-label="Forward" disabled>
+          <svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5" /></svg>
+        </button>
+        <button id="reload" data-action="reload" title="Reload" aria-label="Reload">
+          <svg class="icon-reload" viewBox="0 0 16 16"><path d="M13 8a5 5 0 1 1-1.5-3.6M13 2.5v3h-3" /></svg>
+          <svg class="icon-stop" viewBox="0 0 16 16"><path d="m4 4 8 8M12 4l-8 8" /></svg>
+        </button>
+        <button data-action="home" title="Home" aria-label="Home">
+          <svg viewBox="0 0 16 16"><path d="M2.5 7.5 8 3l5.5 4.5M4 6.5V13h8V6.5" /></svg>
+        </button>
+      </nav>
+
+      <div class="title" id="title">Cinejoy</div>
+
+      <button class="shield" id="shield" data-action="toggle-shield" title="Toggle ad block">
+        <svg viewBox="0 0 16 16"><path d="M8 1.8 13 3.6v4.1c0 3-2.1 5.3-5 6.5-2.9-1.2-5-3.5-5-6.5V3.6z" /></svg>
+        <span id="shield-label">Starting</span>
+      </button>
+
+      <div class="progress" id="progress"></div>
+    </header>
+    <script src="chrome.js"></script>
+  </body>
+</html>

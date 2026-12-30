@@ -1,0 +1,57 @@
+{
+  "name": "cinejoy-desktop",
+  "version": "1.0.0",
+  "description": "Unofficial desktop app for cinejoy.pk with built-in ad and popup blocking.",
+  "main": "src/main.js",
+  "author": "voidedlegacy",
+  "license": "MIT",
+  "homepage": "https://github.com/voidedlegacy/cinejoy-desktop",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/voidedlegacy/cinejoy-desktop.git"
+  },
+  "scripts": {
+    "start": "electron .",
+    "icon": "electron scripts/make-icon.js",
+    "smoke": "electron scripts/smoke.js",
+    "pack": "electron-builder --dir --publish never",
+    "dist": "electron-builder --publish never"
+  },
+  "dependencies": {
+    "@ghostery/adblocker-electron": "^2.20.6"
+  },
+  "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.voidedlegacy.cinejoy-desktop",
+    "productName": "Cinejoy Desktop",
+    "files": [
+      "src/**/*"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "artifactName": "Cinejoy-Desktop-${version}-${os}-${arch}.${ext}",
+    "mac": {
+      "category": "public.app-category.entertainment",
+      "target": [
+        "dmg"
+      ],
+      "identity": "-",
+      "hardenedRuntime": false
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "AudioVideo"
+    }
+  }
+}

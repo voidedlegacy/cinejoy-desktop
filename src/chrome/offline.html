@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'" />
+    <title>Can't reach Cinejoy</title>
+    <style>
+      body {
+        display: grid;
+        place-items: center;
+        height: 100vh;
+        margin: 0;
+        background: #0b0d0c;
+        color: #e8ece9;
+        font: 15px/1.5 system-ui, -apple-system, 'Segoe UI', sans-serif;
+        text-align: center;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 22px;
+        font-weight: 650;
+      }
+      p {
+        margin: 0 0 22px;
+        color: #7f8a83;
+      }
+      button {
+        padding: 10px 22px;
+        border: 0;
+        border-radius: 999px;
+        background: #95ff50;
+        color: #0b0d0c;
+        font: inherit;
+        font-weight: 650;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #adff78;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Can't reach Cinejoy</h1>
+      <p id="reason">Check your internet connection.</p>
+      <button id="retry">Try again</button>
+    </main>
+    <script src="offline.js"></script>
+  </body>
+</html>
